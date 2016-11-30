@@ -4,6 +4,6 @@
 
 ***
 
-[Об авторе](http://egno.github.io/)
+[Об авторе](https://egno.github.io/)
 
 [Блог Про SQL](https://prosql.github.io/)
